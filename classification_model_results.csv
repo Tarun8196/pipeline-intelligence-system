@@ -1,0 +1,5 @@
+Algorithm,Accuracy (%),Precision (%),Recall (%),F1 Score (%)
+Decision Tree,57.78,48.43,57.78,50.45
+Random Forest,58.14,47.09,58.14,49.94
+KNN,52.77,46.63,52.77,48.8
+Logistic Regression,21.47,56.05,21.47,23.33

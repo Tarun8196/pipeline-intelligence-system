@@ -1,0 +1,12 @@
+{
+    "input_columns": [
+        "Accident Year",
+        "Accident State",
+        "Liquid Type",
+        "Pipeline Type"
+    ],
+    "target_column": "Cause Category",
+    "pipeline_columns": [
+        "Pipeline Type"
+    ]
+}
